@@ -1,5 +1,5 @@
-## [Pagination ](/Pagination-Filtering-Sorting-Searching-Together)
-## [Offline Ready Site ](/Make-Your-Site-Offline-First-%F0%9F%92%AA-Your-site-will-work-in-offline-too-%F0%9F%98%87)
+## [Pagination ](https://github.com/samayun/ecommerce-laravel-vue/wiki/Pagination-Filtering-Sorting-Searching-Together)
+## [Offline Ready Site ](https://github.com/samayun/ecommerce-laravel-vue/wiki/Make-Your-Site-Offline-First-%F0%9F%92%AA-Your-site-will-work-in-offline-too-%F0%9F%98%87)
 Welcome to the ecommerce-laravel-vue wiki!
 In this project I used some cool feature like
 
