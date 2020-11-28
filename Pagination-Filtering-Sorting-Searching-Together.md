@@ -404,7 +404,7 @@ export default {
 ```
 
 > OUTPUT
-[![ GET FILTER RESULT](images/filter_result.png)](images/filter_result.png)
+[![ GET FILTER RESULT](https://github.com/samayun/ecommerce-laravel-vue/blob/master/docs/images/filter_result.png)](https://github.com/samayun/ecommerce-laravel-vue/blob/master/docs/images/filter_result.png)
 
 ## <p style="color:green;background:#eee;padding-left:13px;">Now Preparing project for Localization & Translating</p>
 
@@ -413,7 +413,7 @@ Run this npm command
     npm install vue-i18n vuex-persistedstate
 
 # Here is final output of categories.vue
-[![Categories OUTPUT](images/categories.vue.png)](images/categories.vue.png) 
+[![Categories OUTPUT](https://github.com/samayun/ecommerce-laravel-vue/blob/master/docs/categories.vue.png)](https://github.com/samayun/ecommerce-laravel-vue/blob/master/docs/images/categories.vue.png)
 
 PHP Artisan Clear Commands
    ` php artisan config:clear && php artisan route:clear && php artisan view:clear`
