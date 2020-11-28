@@ -410,10 +410,10 @@ export default {
 
 Run this npm command
 
-    npm install vue-i18n vuex-persistedstate
+'npm install vue-i18n vuex-persistedstate'
 
 # Here is final output of categories.vue
-[![Categories OUTPUT](https://github.com/samayun/ecommerce-laravel-vue/blob/master/docs/categories.vue.png)](https://github.com/samayun/ecommerce-laravel-vue/blob/master/docs/images/categories.vue.png)
+[![Categories OUTPUT](https://github.com/samayun/ecommerce-laravel-vue/blob/master/docs/images/categories.vue.png)](https://github.com/samayun/ecommerce-laravel-vue/blob/master/docs/images/categories.vue.png)
 
 PHP Artisan Clear Commands
    ` php artisan config:clear && php artisan route:clear && php artisan view:clear`
